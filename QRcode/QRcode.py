@@ -28,7 +28,6 @@ else:
     qr.add_data(url)
     qr.make(fit=True)
     print("generating image...")
-    #just looks cooler
     time.sleep(0.50)
     img = qr.make_image()
     img.save(file_path)
